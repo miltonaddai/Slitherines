@@ -1,0 +1,12 @@
+{
+  "name": "snake-multiplayer",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "yarn workspace frontend dev",
+    "build": "yarn workspace frontend build",
+    "preview": "yarn workspace frontend preview"
+  }
+}
